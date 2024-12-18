@@ -1,4 +1,3 @@
-# Project Planning
 
 ## 1. AluGirls - Plataforma de Acolhimento para Calouras
 
